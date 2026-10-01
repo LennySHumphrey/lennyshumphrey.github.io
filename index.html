@@ -4,13 +4,36 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Lenny Success Humphrey Portfolio</title>
+		<title>Lenny Success Humphrey | Data Analyst Portfolio</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Portfolio of Lenny Success Humphrey, a data analyst working with SQL (PostgreSQL), Tableau and Python. E-commerce analytics, database design and BI dashboards." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			#intro p.role {
+				font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+				font-style: normal;
+				font-weight: 900;
+				font-size: 0.95em;
+				letter-spacing: 0.2em;
+				text-transform: uppercase;
+				line-height: 1.4;
+				margin: 0 0 1.4em 0;
+			}
+			#intro p.summary {
+				font-family: "Merriweather", Georgia, serif;
+				font-style: normal;
+				font-weight: 300;
+				font-size: 1.05em;
+				line-height: 1.9;
+				max-width: 42em;
+				margin: 0 auto;
+				text-wrap: balance;
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -19,10 +42,9 @@
 
 				<!-- Intro -->
 					<div id="intro">
-						<h1>Lenny Success Humphrey<br />
-						</h1>
-						<p>Data Analyst focused on SQL-driven insights and business intelligence. | Python • SQL • Data Cleaning & Analysis </a><br />
-						</p>
+						<h1>Lenny Success Humphrey</h1>
+						<p class="role">Data Analyst | SQL &bull; Tableau &bull; Python</p>
+						<p class="summary">I build the database, write the SQL and design the dashboard. I find where money goes in and results don't come out as expected, from e-commerce revenue to health spending across 180 countries.</p>
 						<ul class="actions">
 							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
 						</ul>
@@ -30,7 +52,7 @@
 
 				<!-- Header -->
 					<header id="header">
-						<a href="index.html" class="logo">Projects</a>
+						<a href="index.html" class="logo">Lenny Humphrey</a>
 					</header>
 
 				<!-- Nav -->
@@ -39,91 +61,86 @@
 							<li class="active"><a href="index.html">Projects</a></li>
 						</ul>
 						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/lenny-humphrey-73217b339/" target = "_blank" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/LennySHumphrey" target = "_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/lenny-humphrey-73217b339/" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/LennySHumphrey" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 						</ul>
 					</nav>
 
 				<!-- Main -->
 					<div id="main">
 
-						<!-- Featured Post -->
+						<!-- Project 1: Global health system analysis (Python) -->
 							<article class="post featured">
 								<header class="major">
-							
-									<h2><a href="https://github.com/LennySHumphrey/E-Commerce-Business-Intelligence-Dashboard.git" target = "_blank">E-Commerce Business Intelligence Dashboard<br />
-									</a></h2>
-									<p>An interactive Tableau dashboard built on insights generated from my SQL analytics project. The dashboard visualizes revenue trends, customer behavior, and product performance to surface patterns and support data-driven decisions. Designed to translate complex queries into intuitive visuals that stakeholders can quickly understand and act on.</p>
+									<h2><a href="https://github.com/LennySHumphrey/Avoidable-Deaths-and-Efficiency-Gaps.-Global-Health-System-Analysis" target="_blank" rel="noopener noreferrer">Avoidable Deaths &amp; Efficiency Gaps: A Global Health System Analysis</a></h2>
+									<p>Some countries spend heavily on healthcare and still lose people to treatable causes, while others spend little and keep outcomes strong. I measured that gap across WHO Member States from 2000 to 2021 using Data Envelopment Analysis, then grouped countries into four performance archetypes with K-Means clustering and tested what drives efficiency with OLS regression. The USA scores 0.523 on efficiency while the UAE scores 1.000, and Sri Lanka reaches 0.894 on a fraction of the spend. Average efficiency slipped from 0.691 to 0.663 even as avoidable mortality fell 39%. Built in Python with PuLP, scikit-learn and statsmodels.</p>
 								</header>
-								<a href="https://github.com/LennySHumphrey/E-Commerce-Business-Intelligence-Dashboard.git" target = "_blank" class="image main"><img src="images/TableauImage.jpeg" alt="" /></a>								
+								<!-- IMAGE: save your clustering visual as images/HealthImage.jpg (or change the file name and extension below) -->
+								<a href="https://github.com/LennySHumphrey/Avoidable-Deaths-and-Efficiency-Gaps.-Global-Health-System-Analysis" target="_blank" rel="noopener noreferrer" class="image main"><img src="images/HealthImage_DRAFT.png" alt="K-Means clustering of countries into four health system archetypes: High-Spend Systems, Low-Spend Overachievers, Middle-Income Mixed, and Resource-Constrained." /></a>
 								<ul class="actions special">
-									<li><a href="https://github.com/LennySHumphrey/E-Commerce-Business-Intelligence-Dashboard.git" target = "_blank" class="button large">View Project</a></li>
+									<li><a href="https://github.com/LennySHumphrey/Avoidable-Deaths-and-Efficiency-Gaps.-Global-Health-System-Analysis" target="_blank" rel="noopener noreferrer" class="button large">View Project</a></li>
 								</ul>
 							</article>
 
-						<!-- Posts -->
-					<div id="main">
+						<!-- Project 2: SQL (the foundation for the dashboard below) -->
 							<article class="post featured">
 								<header class="major">
-									
-									<h2><a href="https://github.com/LennySHumphrey/SQL-Portfolio-105-Problems.git" target = "_blank"> E-Commerce SQL Analytics & Database Design<br />
-									</a></h2>
-									<p>A self-built e-commerce analytics project where I designed a relational database and used SQL to answer practical business questions around revenue, customers, and product performance. Built 105 progressively complex queries — from joins to CTEs and window functions — with a focus on transforming raw data into clear, decision-ready insights.</p>
+									<h2><a href="https://github.com/LennySHumphrey/SQL-Portfolio-105-Problems" target="_blank" rel="noopener noreferrer">E-Commerce SQL Analytics &amp; Database Design</a></h2>
+									<p>I designed a relational PostgreSQL database for an e-commerce business and wrote 105 progressively harder queries to answer questions on revenue, customers and product performance, from joins to CTEs and window functions.</p>
 								</header>
-								<a href="https://github.com/LennySHumphrey/SQL-Portfolio-105-Problems.git" target = "_blank" class="image main"><img src="images/SQLImage.jpg" alt="" /></a>
+								<a href="https://github.com/LennySHumphrey/SQL-Portfolio-105-Problems" target="_blank" rel="noopener noreferrer" class="image main"><img src="images/SQLImage.jpg" alt="Project summary for E-Commerce SQL Analytics: an entity-relationship diagram of the database schema and a sample PostgreSQL query using joins and window functions." /></a>
 								<ul class="actions special">
-									<li><a href="https://github.com/LennySHumphrey/SQL-Portfolio-105-Problems.git" target = "_blank" class="button large">View Project</a></li>
+									<li><a href="https://github.com/LennySHumphrey/SQL-Portfolio-105-Problems" target="_blank" rel="noopener noreferrer" class="button large">View Project</a></li>
 								</ul>
 							</article>
 
+						<!-- Project 3: Tableau dashboard -->
+							<article class="post featured">
+								<header class="major">
+									<h2><a href="https://github.com/LennySHumphrey/E-Commerce-Business-Intelligence-Dashboard" target="_blank" rel="noopener noreferrer">E-Commerce Business Intelligence Dashboard</a></h2>
+									<p>A Tableau dashboard built on the data from the SQL project above. It tracks total revenue, orders, monthly revenue, revenue by category and top customers. In this dataset, 62% of customers bought only once, and monthly revenue swung sharply from month to month.</p>
+								</header>
+								<a href="https://github.com/LennySHumphrey/E-Commerce-Business-Intelligence-Dashboard" target="_blank" rel="noopener noreferrer" class="image main"><img src="images/Tableau Image.jpg" alt="Project summary for the E-Commerce Tableau dashboard: revenue overview tiles, a monthly revenue line chart, revenue by category and top customers, with key findings on revenue volatility and one-time buyers." /></a>
+								<ul class="actions special">
+									<li><a href="https://github.com/LennySHumphrey/E-Commerce-Business-Intelligence-Dashboard" target="_blank" rel="noopener noreferrer" class="button large">View Project</a></li>
+								</ul>
+							</article>
 
+					</div>
 
-								<!--          
-								<article>
-									<header>
-										<span class="date">April 22, 2017</span>
-										<h2><a href="#">Primis eget<br />
-										imperdiet lorem</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article> -->
-
-
-
-						<section class="split contact"> 
+				<!-- Footer -->
+					<footer id="footer">
+						<section class="split contact">
 							<section class="alt">
-								<h3>Address</h3>
-								<p> Remote (UTC +1)<br />
-								</p>
+								<h3>Location</h3>
+								<p>Remote (UTC +1)</p>
 							</section>
 							<section>
-								<h3>Phone</h3>
-								<p><a href="https://calendly.com/humphreysuccess4" target = "_blank">https://calendly.com/humphreysuccess4 </a></p>
+								<h3>Book a call</h3>
+								<p><a href="https://calendly.com/humphreysuccess4" target="_blank" rel="noopener noreferrer">Schedule on Calendly</a></p>
 							</section>
 							<section>
 								<h3>Email</h3>
-								<p><a href="mailto:humphreysuccess4@gmail.com" target = "_blank">humphreysuccess4@gmail.com</a></p>
+								<p><a href="mailto:humphreysuccess4@gmail.com">humphreysuccess4@gmail.com</a></p>
 							</section>
 							<section>
 								<h3>Socials</h3>
 								<ul class="icons alt">
-									<li><a href="https://www.linkedin.com/in/lenny-humphrey-73217b339/" target = "_blank" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://github.com/LennySHumphrey" target = "_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+									<li><a href="https://www.linkedin.com/in/lenny-humphrey-73217b339/" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/LennySHumphrey" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 								</ul>
 							</section>
 						</section>
 					</footer>
 
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
-
 			</div>
+
+		<!-- Safety net: reveals the intro after 1.5 seconds even if a slow file or a script error stops the template from doing it -->
+		<script>
+			window.addEventListener('DOMContentLoaded', function () {
+				setTimeout(function () { document.body.classList.remove('is-preload'); }, 1500);
+			});
+		</script>
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
